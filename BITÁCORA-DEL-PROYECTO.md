@@ -1,0 +1,1 @@
+Ir poniendo como va el proceso de creacion
