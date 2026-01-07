@@ -1,1 +1,3 @@
-Ir poniendo como va el proceso de creacion
+|Titulo|Descripción|Estado|
+|:---|:---:|---:|
+|Tarea 1|Descripción de la tarea|En proceso|
