@@ -6,19 +6,20 @@ Todos los endpoints de la aplicación se encuentran centralizados en un único m
 Se define el uso de mecanismos de persistencia según la funcionalidad:
 
 - Login:
-Uso de localStorage para almacenar el token de sesión
-Uso de Context API para la gestión del estado global del usuario autenticado
+ - Uso de localStorage para almacenar el token de sesión
+ - Uso de Context API para la gestión del estado global del usuario autenticado
 ## Fetching de datos
 La obtención de datos se divide en dos tipos de vistas:
 
 - Vistas dinámicas:
 
-Datos obtenidos mediante peticiones a la API
-Contenido que cambia según la interacción del usuario
+ - Datos obtenidos mediante peticiones a la API
+ - Contenido que cambia según la interacción del usuario 
+
 - Vistas estáticas:
 
-Contenido fijo o precargado
-No requiere llamadas constantes al backend
+ - Contenido fijo o precargado
+ - No requiere llamadas constantes al backend
 ## Autenticación
 El sistema de autenticación se basa en:
 
