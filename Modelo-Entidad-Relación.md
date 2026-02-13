@@ -1,3 +1,2 @@
 
-<img width="721" height="1371" alt="diagramaProyecto drawio (1)" src="https://github.com/user-attachments/assets/b21b46c7-4792-47eb-bdcf-117dde4c5eed" />
-INSERTAR FOTO
+<img width="721" height="1591" alt="diagramaProyecto drawio (2)" src="https://github.com/user-attachments/assets/d61d12fa-149b-4783-8afb-4a3e8089b10c" />
