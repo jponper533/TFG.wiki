@@ -1,4 +1,4 @@
-|Titulo|Descripción|
+|Semanas|Descripción|
 |:---|:---|
 |Semana 1|La primera semana me centre en hacer el login de mi pagina, utilice la validación por token predeterminada que incluye SANCTUM en Laravel para ello. Además, implemente también el sistema de reseteo de contraseña, utilice las variables de entornos que proporciona laravel en .env, simplemente tuve que añadir un host de envió de correos gratuito, en mi caso, utilice el de Google|
-|Tarea 2|Descripción de la tarea|En proceso|
+|Semana 2|Hice varias paginas estáticas, como la de "contactos" y la de "sobre nosotros", además de usar react-router-dom para poder hacer un biglayout que contenga el header, un outlet y un footer para poder usarlo en app.jsx y que todas las vistas ya tengan estos dos componentes|
