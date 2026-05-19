@@ -7,7 +7,7 @@ Se define el uso de mecanismos de persistencia según la funcionalidad:
 
 - Login:
   - Uso de localStorage para almacenar el token de sesión
-  - Uso de Context API para la gestión del estado global del usuario autenticado
+  - Uso de una función en la API con la ayuda de Sanctum para la gestión del estado global del usuario autenticado
 ## Fetching de datos
 La obtención de datos se divide en dos tipos de vistas:
 
@@ -24,3 +24,9 @@ La obtención de datos se divide en dos tipos de vistas:
 El sistema de autenticación se basa en:
 
 - JWT (JSON Web Token) para la gestión de sesiones seguras y la validación de usuarios
+
+## Stack tecnológico
+  - Backend: Laravel 12 (PHP 8.4)
+  - Frontend: ReactJS+ CSS
+  - Base de datos: MySQL
+  - Entorno: Docker
