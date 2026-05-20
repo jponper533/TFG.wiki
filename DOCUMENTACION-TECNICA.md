@@ -30,3 +30,9 @@ El sistema de autenticación se basa en:
   - Frontend: ReactJS+ CSS
   - Base de datos: MySQL
   - Entorno: Docker
+
+## Despliegue
+  - AWS:
+    - RDS: Servicio utilizado para crear y guardar la base de datos de la aplicación
+    - EC2: Servicio utilizado para el despliegue del backend con la ayuda de nginx y duckdns
+  - Vercel: Utilizado para el despliegue del frontend enlazándolo con el backend gracias al fichero vercel.json y las variables de entorno que puedes poner en vercel
