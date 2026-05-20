@@ -1,4 +1,27 @@
-# Arquitectura de fichero
+# Note-Book || Gestoria de notas de IES Juan de la Cierva
+## Tematica
+ - Gestoria de notas 
+## Objetivo
+ - Una aplicación que sirve para gestionar notas, el profesor se encargara de crearlo y el alumno de revisar su calificación
+## Funcionalidades
+- Roles
+  - Admin: Podra hacer todo lo relacionado a los dos roles siguientes, borrar o poner asignaturas y poner noticias en el tablon de anuncios
+  - Profesor: Podra crear y ver las notas relacionadas a sus asignaturas, ademas de comentarlos
+  - Alumno: Podra ver sus notas y noticias.
+- Vistas:
+  - Home
+  - Login
+  - Recuperar contraseña
+  - Sobre nosotros
+  - Contacto
+  - CRUD de Usuario
+  - CRUD notas
+  - CRUD Admin
+  - CRUD asignaturas
+  - CRUD noticias
+  - Vista Perfil
+  - Trimestres
+
 ## Centralización de los endpoints
 Todos los endpoints de la aplicación se encuentran centralizados en un único módulo para facilitar el mantenimiento y la escalabilidad del proyecto.
 
